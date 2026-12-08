@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GrowMitra – Marketing for Small Business</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Kannada:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#f3faf4;--card:#fff;--ink:#14301c;--mut:#4d6b56;--g1:#dcf1df;--g2:#b9e3bf;--g5:#3fa356;--g6:#2d8a45;--g7:#1f6e36;--line:#cfe6d3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a12;--card:#16261b;--ink:#e6f4e9;--mut:#9dbba5;--g1:#1d3a26;--g2:#2a5a3a;--g5:#4cb866;--g6:#5ccb78;--g7:#8fe0a3;--line:#2a4632}}
+:root[data-theme="dark"]{--bg:#0e1a12;--card:#16261b;--ink:#e6f4e9;--mut:#9dbba5;--g1:#1d3a26;--g2:#2a5a3a;--g5:#4cb866;--g6:#5ccb78;--g7:#8fe0a3;--line:#2a4632}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans","Noto Sans Devanagari","Noto Sans Kannada",system-ui,sans-serif;line-height:1.6}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.bar{max-width:1000px;margin:auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.logo{font-weight:700;font-size:1.25rem;color:var(--g6);text-decoration:none}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{padding:6px 12px;border-radius:20px;text-decoration:none;color:var(--ink);font-size:.9rem}
+nav a.on,nav a:hover{background:var(--g1);color:var(--g7)}
+.lang button{border:1px solid var(--g5);background:transparent;color:var(--g6);padding:4px 10px;border-radius:14px;cursor:pointer;font:inherit;font-size:.85rem}
+.lang button.on{background:var(--g6);color:#fff}
+main{max-width:1000px;margin:auto;padding:20px 16px 60px}
+section{display:none}section.on{display:block}
+.hero{background:linear-gradient(135deg,var(--g2),var(--g1));border-radius:20px;padding:36px 24px;text-align:center}
+.hero h1{margin:0 0 8px;font-size:clamp(1.6rem,5vw,2.4rem);color:var(--g7)}
+.hero p{max-width:560px;margin:0 auto 18px;color:var(--ink)}
+.btn{display:inline-block;background:var(--g6);color:#fff;border:0;border-radius:10px;padding:10px 20px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.alt{background:var(--g1);color:var(--g7)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 6px;color:var(--g6);font-size:1.05rem}
+.card p{margin:0;color:var(--mut);font-size:.92rem}
+h2{color:var(--g7);margin:4px 0 14px}
+label{display:block;font-weight:600;font-size:.88rem;margin:10px 0 4px}
+input,select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 14px}
+.out{margin-top:14px;display:grid;gap:12px}
+.note{background:var(--g1);color:var(--g7);padding:10px 14px;border-radius:10px;font-size:.92rem}
+.tag{display:inline-block;background:var(--g1);color:var(--g7);font-size:.78rem;padding:2px 8px;border-radius:10px;margin-bottom:6px}
+.copy{margin-top:8px;font-size:.82rem;padding:5px 12px}
+.big{font-size:1.6rem;font-weight:700;color:var(--g6)}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:20px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#home">🌿 GrowMitra</a>
+<nav id="nav"></nav>
+<div class="lang"><button data-l="0" class="on">EN</button> <button data-l="1">हिं</button> <button data-l="2">ಕನ್ನಡ</button></div>
+</div></header>
+<main>
+<section id="home" class="on">
+<div class="hero"><h1 data-k="h1"></h1><p data-k="h2"></p><a class="btn" href="#profile" data-k="start"></a></div>
+<div class="grid">
+<div class="card"><h3 data-k="f1t"></h3><p data-k="f1d"></p></div>
+<div class="card"><h3 data-k="f2t"></h3><p data-k="f2d"></p></div>
+<div class="card"><h3 data-k="f3t"></h3><p data-k="f3d"></p></div>
+<div class="card"><h3 data-k="f4t"></h3><p data-k="f4d"></p></div>
+</div></section>
+
+<section id="profile"><h2 data-k="navProfile"></h2>
+<div class="card"><div class="row">
+<div><label data-k="biz"></label><input id="biz"></div>
+<div><label data-k="owner"></label><input id="owner"></div>
+<div><label data-k="reg"></label><input id="reg"></div>
+<div><label data-k="cat"></label><select id="cat"></select></div>
+<div><label data-k="city"></label><input id="city"></div>
+<div><label data-k="phone"></label><input id="phone" inputmode="tel"></div>
+<div><label data-k="prod"></label><input id="prod"></div>
+<div><label data-k="aud"></label><select id="aud"></select></div>
+<div><label data-k="bud"></label><select id="bud"></select></div>
+<div><label data-k="mar"></label><select id="mar"></select></div>
+</div><p><button class="btn" id="save" data-k="save"></button> <span id="saved"></span></p></div></section>
+
+<section id="create"><h2 data-k="navCreate"></h2><div id="need1" class="note" hidden data-k="need"></div>
+<div class="card"><div class="row">
+<div><label data-k="prod"></label><input id="gprod"></div>
+<div><label data-k="tone"></label><select id="tone"></select></div>
+<div><label data-k="plat"></label><select id="plat"><option>Instagram</option><option>Facebook</option><option>WhatsApp</option></select></div>
+</div><p><button class="btn" id="gen" data-k="gen"></button></p></div>
+<div class="out" id="capOut"></div></section>
+
+<section id="campaigns"><h2 data-k="navCamp"></h2><div id="need2" class="note" hidden data-k="need"></div><div class="out" id="campOut"></div></section>
+
+<section id="offers"><h2 data-k="navOff"></h2><div id="need3" class="note" hidden data-k="need"></div><div class="out" id="offOut"></div></section>
+
+<section id="track"><h2 data-k="navTrack"></h2>
+<div class="card"><div class="row">
+<div><label data-k="reach"></label><input id="reach" type="number" min="0"></div>
+<div><label data-k="inq"></label><input id="inq" type="number" min="0"></div>
+<div><label data-k="sales"></label><input id="sales" type="number" min="0"></div>
+</div><p><button class="btn" id="calc" data-k="calc"></button></p><div id="trOut"></div></div></section>
+</main>
+<footer>🌿 GrowMitra · <span data-k="foot"></span></footer>
+
+<script>
+const LN=["en","hi","kn"];
+const U={
+en:{navHome:"Home",navProfile:"My Business",navCreate:"Create Content",navCamp:"Campaigns",navOff:"Offers",navTrack:"Track Progress",h1:"Grow your business, simply.",h2:"Free and easy marketing tools for small shop owners: captions, campaign ideas and offers in your own language.",start:"Register my business",f1t:"✍️ Captions",f1d:"Ready-to-post captions and hashtags in seconds.",f2t:"📣 Campaigns",f2d:"Ideas matched to your product, customers and budget.",f3t:"🎁 Offers",f3d:"Discounts that attract buyers and protect your profit.",f4t:"📊 Track",f4d:"See how many people enquire and buy.",biz:"Business name",owner:"Owner name",reg:"Registration / GST / Udyam no. (optional)",cat:"Business type",city:"City / town",phone:"Phone / WhatsApp",prod:"Main product or service",aud:"Target customers",bud:"Monthly marketing budget",mar:"Profit margin",save:"Save profile",saved:"✔ Saved",need:"Please fill your business profile first for better results.",tone:"Tone",plat:"Platform",gen:"Generate captions",copy:"Copy",copied:"Copied!",reach:"People reached this week",inq:"Enquiries received",sales:"Sales made",calc:"Check performance",enqRate:"Enquiry rate",convRate:"Sales conversion",foot:"Made for small businesses",food:"Food & snacks",cloth:"Clothing",craft:"Handicrafts & home",serv:"Services",other:"Other",youth:"Students & youth",family:"Families & homemakers",pro:"Working professionals",senior:"Seniors & everyone",b0:"Almost nothing (free ideas)",b1:"Up to ₹2,000 / month",b2:"Above ₹2,000 / month",m0:"Low (under 15%)",m1:"Medium (15–30%)",m2:"High (over 30%)",friendly:"Friendly",festive:"Festive",urgent:"Urgent",call:"Call/WhatsApp",off:"off",tip:"Tip"},
+hi:{navHome:"होम",navProfile:"मेरा व्यवसाय",navCreate:"कंटेंट बनाएँ",navCamp:"अभियान",navOff:"ऑफ़र",navTrack:"प्रगति देखें",h1:"अपना व्यवसाय आसानी से बढ़ाएँ।",h2:"छोटे दुकानदारों के लिए मुफ़्त और आसान मार्केटिंग टूल: अपनी भाषा में कैप्शन, अभियान के आइडिया और ऑफ़र।",start:"मेरा व्यवसाय पंजीकृत करें",f1t:"✍️ कैप्शन",f1d:"पोस्ट के लिए तैयार कैप्शन और हैशटैग, कुछ ही सेकंड में।",f2t:"📣 अभियान",f2d:"आपके उत्पाद, ग्राहकों और बजट के अनुसार आइडिया।",f3t:"🎁 ऑफ़र",f3d:"ऐसी छूट जो ग्राहक खींचे और मुनाफ़ा बचाए।",f4t:"📊 प्रगति",f4d:"देखें कितने लोग पूछताछ करते और खरीदते हैं।",biz:"व्यवसाय का नाम",owner:"मालिक का नाम",reg:"पंजीकरण / GST / उद्यम नंबर (वैकल्पिक)",cat:"व्यवसाय का प्रकार",city:"शहर / कस्बा",phone:"फ़ोन / व्हाट्सऐप",prod:"मुख्य उत्पाद या सेवा",aud:"लक्षित ग्राहक",bud:"मासिक मार्केटिंग बजट",mar:"मुनाफ़ा मार्जिन",save:"प्रोफ़ाइल सहेजें",saved:"✔ सहेज लिया",need:"बेहतर नतीजों के लिए पहले अपनी व्यवसाय प्रोफ़ाइल भरें।",tone:"अंदाज़",plat:"प्लैटफ़ॉर्म",gen:"कैप्शन बनाएँ",copy:"कॉपी करें",copied:"कॉपी हो गया!",reach:"इस हफ़्ते कितने लोगों तक पहुँचे",inq:"पूछताछ की संख्या",sales:"बिक्री की संख्या",calc:"प्रदर्शन जाँचें",enqRate:"पूछताछ दर",convRate:"बिक्री में बदलाव",foot:"छोटे व्यवसायों के लिए बना",food:"खाना और स्नैक्स",cloth:"कपड़े",craft:"हस्तशिल्प और घर",serv:"सेवाएँ",other:"अन्य",youth:"छात्र और युवा",family:"परिवार और गृहिणियाँ",pro:"नौकरीपेशा लोग",senior:"बुज़ुर्ग और सभी",b0:"लगभग कुछ नहीं (मुफ़्त आइडिया)",b1:"₹2,000 / माह तक",b2:"₹2,000 / माह से ज़्यादा",m0:"कम (15% से कम)",m1:"मध्यम (15–30%)",m2:"ज़्यादा (30% से अधिक)",friendly:"दोस्ताना",festive:"त्योहार",urgent:"जल्दी वाला",call:"कॉल/व्हाट्सऐप",off:"छूट",tip:"सुझाव"},
+kn:{navHome:"ಮುಖಪುಟ",navProfile:"ನನ್ನ ವ್ಯಾಪಾರ",navCreate:"ವಿಷಯ ರಚಿಸಿ",navCamp:"ಅಭಿಯಾನಗಳು",navOff:"ಕೊಡುಗೆಗಳು",navTrack:"ಪ್ರಗತಿ ನೋಡಿ",h1:"ನಿಮ್ಮ ವ್ಯಾಪಾರವನ್ನು ಸುಲಭವಾಗಿ ಬೆಳೆಸಿ.",h2:"ಸಣ್ಣ ಅಂಗಡಿಯವರಿಗೆ ಉಚಿತ ಮತ್ತು ಸುಲಭ ಮಾರ್ಕೆಟಿಂಗ್ ಸಾಧನಗಳು: ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲೇ ಕ್ಯಾಪ್ಷನ್, ಅಭಿಯಾನ ಐಡಿಯಾ ಮತ್ತು ಕೊಡುಗೆಗಳು.",start:"ನನ್ನ ವ್ಯಾಪಾರ ನೋಂದಾಯಿಸಿ",f1t:"✍️ ಕ್ಯಾಪ್ಷನ್",f1d:"ಪೋಸ್ಟ್‌ಗೆ ಸಿದ್ಧ ಕ್ಯಾಪ್ಷನ್ ಮತ್ತು ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್, ಕ್ಷಣಗಳಲ್ಲಿ.",f2t:"📣 ಅಭಿಯಾನ",f2d:"ನಿಮ್ಮ ಉತ್ಪನ್ನ, ಗ್ರಾಹಕರು ಮತ್ತು ಬಜೆಟ್‌ಗೆ ಹೊಂದುವ ಐಡಿಯಾಗಳು.",f3t:"🎁 ಕೊಡುಗೆ",f3d:"ಗ್ರಾಹಕರನ್ನು ಸೆಳೆಯುವ, ಲಾಭ ಉಳಿಸುವ ರಿಯಾಯಿತಿಗಳು.",f4t:"📊 ಪ್ರಗತಿ",f4d:"ಎಷ್ಟು ಜನ ವಿಚಾರಿಸುತ್ತಾರೆ, ಖರೀದಿಸುತ್ತಾರೆ ನೋಡಿ.",biz:"ವ್ಯಾಪಾರದ ಹೆಸರು",owner:"ಮಾಲೀಕರ ಹೆಸರು",reg:"ನೋಂದಣಿ / GST / ಉದ್ಯಮ ಸಂಖ್ಯೆ (ಐಚ್ಛಿಕ)",cat:"ವ್ಯಾಪಾರದ ವಿಧ",city:"ನಗರ / ಪಟ್ಟಣ",phone:"ಫೋನ್ / ವಾಟ್ಸಾಪ್",prod:"ಮುಖ್ಯ ಉತ್ಪನ್ನ ಅಥವಾ ಸೇವೆ",aud:"ಗುರಿ ಗ್ರಾಹಕರು",bud:"ಮಾಸಿಕ ಮಾರ್ಕೆಟಿಂಗ್ ಬಜೆಟ್",mar:"ಲಾಭದ ಮಾರ್ಜಿನ್",save:"ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ",saved:"✔ ಉಳಿಸಲಾಗಿದೆ",need:"ಉತ್ತಮ ಫಲಿತಾಂಶಕ್ಕಾಗಿ ಮೊದಲು ನಿಮ್ಮ ವ್ಯಾಪಾರ ಪ್ರೊಫೈಲ್ ಭರ್ತಿ ಮಾಡಿ.",tone:"ಶೈಲಿ",plat:"ವೇದಿಕೆ",gen:"ಕ್ಯಾಪ್ಷನ್ ರಚಿಸಿ",copy:"ನಕಲಿಸಿ",copied:"ನಕಲಾಯಿತು!",reach:"ಈ ವಾರ ತಲುಪಿದ ಜನರು",inq:"ಬಂದ ವಿಚಾರಣೆಗಳು",sales:"ಆದ ಮಾರಾಟ",calc:"ಪ್ರದರ್ಶನ ಪರಿಶೀಲಿಸಿ",enqRate:"ವಿಚಾರಣೆ ಪ್ರಮಾಣ",convRate:"ಮಾರಾಟ ಪರಿವರ್ತನೆ",foot:"ಸಣ್ಣ ವ್ಯಾಪಾರಗಳಿಗಾಗಿ ರೂಪಿಸಲಾಗಿದೆ",food:"ಆಹಾರ ಮತ್ತು ತಿಂಡಿ",cloth:"ಬಟ್ಟೆ",craft:"ಕರಕುಶಲ ಮತ್ತು ಮನೆ",serv:"ಸೇವೆಗಳು",other:"ಇತರೆ",youth:"ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಯುವಜನ",family:"ಕುಟುಂಬ ಮತ್ತು ಗೃಹಿಣಿಯರು",pro:"ಉದ್ಯೋಗಸ್ಥರು",senior:"ಹಿರಿಯರು ಮತ್ತು ಎಲ್ಲರೂ",b0:"ಬಹುತೇಕ ಏನೂ ಇಲ್ಲ (ಉಚಿತ ಐಡಿಯಾ)",b1:"ತಿಂಗಳಿಗೆ ₹2,000 ವರೆಗೆ",b2:"ತಿಂಗಳಿಗೆ ₹2,000 ಕ್ಕಿಂತ ಹೆಚ್ಚು",m0:"ಕಡಿಮೆ (15% ಕ್ಕಿಂತ ಕಡಿಮೆ)",m1:"ಮಧ್ಯಮ (15–30%)",m2:"ಹೆಚ್ಚು (30% ಕ್ಕಿಂತ ಹೆಚ್ಚು)",friendly:"ಸ್ನೇಹಪರ",festive:"ಹಬ್ಬದ",urgent:"ತುರ್ತು",call:"ಕರೆ/ವಾಟ್ಸಾಪ್",off:"ರಿಯಾಯಿತಿ",tip:"ಸಲಹೆ"}
+};
+const CAP={
+friendly:[
+["Fresh from {b}! 🌿 Our {p} is made with care for you and your family. Visit us in {c} today!","Loving our {p}? So do our customers! ❤️ Try it at {b} and see why."],
+["{b} से ताज़ा! 🌿 हमारा {p} आपके और आपके परिवार के लिए प्यार से बनाया गया है। आज ही {c} में आइए!","हमारा {p} पसंद आया? हमारे ग्राहकों को भी! ❤️ {b} पर आज़माइए।"],
+["{b} ನಿಂದ ತಾಜಾ! 🌿 ನಮ್ಮ {p} ನಿಮ್ಮ ಮತ್ತು ನಿಮ್ಮ ಕುಟುಂಬಕ್ಕಾಗಿ ಪ್ರೀತಿಯಿಂದ ತಯಾರಿಸಲಾಗಿದೆ. ಇಂದೇ {c} ನಲ್ಲಿ ಭೇಟಿ ನೀಡಿ!","ನಮ್ಮ {p} ಇಷ್ಟವಾಯಿತೇ? ನಮ್ಮ ಗ್ರಾಹಕರಿಗೂ ಇಷ್ಟ! ❤️ {b} ನಲ್ಲಿ ಪ್ರಯತ್ನಿಸಿ."]],
+festive:[
+["Celebrate this festive season with {b}! 🎉 Special {p} for your loved ones.","Make your festival brighter with {p} from {b}. 🪔 Limited stock!"],
+["इस त्योहार {b} के साथ मनाइए! 🎉 अपनों के लिए खास {p}।","{b} के {p} से अपना त्योहार और रोशन कीजिए। 🪔 स्टॉक सीमित है!"],
+["ಈ ಹಬ್ಬವನ್ನು {b} ಜೊತೆ ಆಚರಿಸಿ! 🎉 ಪ್ರೀತಿಪಾತ್ರರಿಗಾಗಿ ವಿಶೇಷ {p}.","{b} ನ {p} ಜೊತೆ ನಿಮ್ಮ ಹಬ್ಬವನ್ನು ಇನ್ನಷ್ಟು ಬೆಳಗಿಸಿ. 🪔 ಸೀಮಿತ ದಾಸ್ತಾನು!"]],
+urgent:[
+["Hurry! ⏰ Limited stock of {p} at {b}. Order today before it is gone!","Only today: grab {p} at {b}. Do not miss out! 🔥"],
+["जल्दी कीजिए! ⏰ {b} पर {p} का सीमित स्टॉक। आज ही ऑर्डर करें!","सिर्फ़ आज: {b} से {p} पाइए। मौका न चूकें! 🔥"],
+["ಬೇಗ ಬನ್ನಿ! ⏰ {b} ನಲ್ಲಿ {p} ಸೀಮಿತ ದಾಸ್ತಾನು. ಇಂದೇ ಆರ್ಡರ್ ಮಾಡಿ!","ಇಂದು ಮಾತ್ರ: {b} ನಿಂದ {p} ಪಡೆಯಿರಿ. ಅವಕಾಶ ತಪ್ಪಿಸಬೇಡಿ! 🔥"]]};
+const CAMP=[
+{b:0,a:"all",t:["WhatsApp Catalogue Broadcast","व्हाट्सऐप कैटलॉग ब्रॉडकास्ट","ವಾಟ್ಸಾಪ್ ಕ್ಯಾಟಲಾಗ್ ಪ್ರಸಾರ"],d:["Share photos and prices of {p} every week on WhatsApp Status and a broadcast list. Cost: free.","{p} की फ़ोटो और दाम हर हफ़्ते व्हाट्सऐप स्टेटस और ब्रॉडकास्ट लिस्ट पर भेजें। खर्च: मुफ़्त।","{p} ಫೋಟೋ ಮತ್ತು ಬೆಲೆಯನ್ನು ವಾರಕ್ಕೊಮ್ಮೆ ವಾಟ್ಸಾಪ್ ಸ್ಟೇಟಸ್ ಮತ್ತು ಬ್ರಾಡ್‌ಕಾಸ್ಟ್ ಪಟ್ಟಿಯಲ್ಲಿ ಕಳುಹಿಸಿ. ವೆಚ್ಚ: ಉಚಿತ."]},
+{b:0,a:"all",t:["Google Business Profile","गूगल बिज़नेस प्रोफ़ाइल","ಗೂಗಲ್ ಬಿಸಿನೆಸ್ ಪ್ರೊಫೈಲ್"],d:["Add your shop to Google Maps with photos and timings so nearby customers find {p}.","अपनी दुकान को फ़ोटो और समय के साथ गूगल मैप्स पर जोड़ें ताकि पास के ग्राहक {p} ढूँढ सकें।","ನಿಮ್ಮ ಅಂಗಡಿಯನ್ನು ಫೋಟೋ ಮತ್ತು ಸಮಯದೊಂದಿಗೆ ಗೂಗಲ್ ಮ್ಯಾಪ್ಸ್‌ಗೆ ಸೇರಿಸಿ, ಹತ್ತಿರದ ಗ್ರಾಹಕರು {p} ಹುಡುಕಬಹುದು."]},
+{b:0,a:"all",t:["Refer a Friend","दोस्त को लाइए","ಸ್ನೇಹಿತರನ್ನು ಕರೆತನ್ನಿ"],d:["Reward customers who bring a friend to buy {p}. Word of mouth is the cheapest growth.","{p} खरीदने के लिए दोस्त लाने वाले ग्राहकों को इनाम दें। मुँह-ज़बानी प्रचार सबसे सस्ता है।","{p} ಖರೀದಿಸಲು ಸ್ನೇಹಿತರನ್ನು ಕರೆತರುವ ಗ್ರಾಹಕರಿಗೆ ಬಹುಮಾನ ನೀಡಿ. ಬಾಯಿ ಮಾತಿನ ಪ್ರಚಾರ ಅತ್ಯಂತ ಅಗ್ಗ."]},
+{b:0,a:["youth","pro"],t:["Short Reels Series","छोटी रील्स सीरीज़","ಸಣ್ಣ ರೀಲ್ಸ್ ಸರಣಿ"],d:["Post 2–3 short videos a week showing how {p} is made or used. Add local hashtags.","हफ़्ते में 2–3 छोटे वीडियो डालें जिनमें {p} बनते या इस्तेमाल होते दिखें। लोकल हैशटैग लगाएँ।","ವಾರಕ್ಕೆ 2–3 ಸಣ್ಣ ವಿಡಿಯೋಗಳಲ್ಲಿ {p} ಹೇಗೆ ತಯಾರಾಗುತ್ತದೆ/ಬಳಕೆಯಾಗುತ್ತದೆ ತೋರಿಸಿ. ಸ್ಥಳೀಯ ಹ್ಯಾಶ್‌ಟ್ಯಾಗ್ ಹಾಕಿ."]},
+{b:0,a:["family","senior"],t:["Loyalty Stamp Card","लॉयल्टी स्टैम्प कार्ड","ಲಾಯಲ್ಟಿ ಸ್ಟ್ಯಾಂಪ್ ಕಾರ್ಡ್"],d:["Give a stamp card: buy {p} five times, get the next one free. Brings customers back.","स्टैम्प कार्ड दें: {p} पाँच बार खरीदें, अगला मुफ़्त। ग्राहक बार-बार आएँगे।","ಸ್ಟ್ಯಾಂಪ್ ಕಾರ್ಡ್ ನೀಡಿ: {p} ಐದು ಬಾರಿ ಖರೀದಿಸಿದರೆ ಮುಂದಿನದು ಉಚಿತ. ಗ್ರಾಹಕರು ಮತ್ತೆ ಬರುತ್ತಾರೆ."]},
+{b:1,a:"all",t:["Festival Special Pack","त्योहार स्पेशल पैक","ಹಬ್ಬದ ವಿಶೇಷ ಪ್ಯಾಕ್"],d:["Launch a gift pack or combo of {p} 10 days before the next festival and promote it daily.","अगले त्योहार से 10 दिन पहले {p} का गिफ़्ट पैक या कॉम्बो लाएँ और रोज़ प्रचार करें।","ಮುಂದಿನ ಹಬ್ಬಕ್ಕೆ 10 ದಿನ ಮೊದಲು {p} ಗಿಫ್ಟ್ ಪ್ಯಾಕ್ ಅಥವಾ ಕಾಂಬೋ ತಂದು ಪ್ರತಿದಿನ ಪ್ರಚಾರ ಮಾಡಿ."]},
+{b:2,a:"all",t:["Local Social Media Ads","लोकल सोशल मीडिया विज्ञापन","ಸ್ಥಳೀಯ ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ಜಾಹೀರಾತು"],d:["Run a ₹100–₹300 per day Facebook/Instagram ad for {p}, shown within 5 km of your shop.","आपकी दुकान के 5 किमी के भीतर {p} के लिए ₹100–₹300 रोज़ का फ़ेसबुक/इंस्टाग्राम विज्ञापन चलाएँ।","ನಿಮ್ಮ ಅಂಗಡಿಯ 5 ಕಿಮೀ ಒಳಗೆ {p} ಗಾಗಿ ದಿನಕ್ಕೆ ₹100–₹300 ಫೇಸ್‌ಬುಕ್/ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್ ಜಾಹೀರಾತು ನಡೆಸಿ."]}];
+const OFF=[
+["{x}% off for first-time customers","नए ग्राहकों को पहले ऑर्डर पर {x}% की छूट","ಹೊಸ ಗ್ರಾಹಕರಿಗೆ ಮೊದಲ ಆರ್ಡರ್‌ನಲ್ಲಿ {x}% ರಿಯಾಯಿತಿ"],
+["Buy 2, get the 3rd at half price","2 खरीदें, तीसरा आधे दाम पर","2 ಖರೀದಿಸಿ, 3ನೇದು ಅರ್ಧ ಬೆಲೆಗೆ"],
+["Festival offer: {x}% off for 3 days","त्योहार ऑफ़र: 3 दिन {x}% छूट","ಹಬ್ಬದ ಕೊಡುಗೆ: 3 ದಿನ {x}% ರಿಯಾಯಿತಿ"],
+["Loyalty: every 6th purchase free","लॉयल्टी: हर 6वीं खरीद मुफ़्त","ನಿಷ್ಠೆ ಕೊಡುಗೆ: ಪ್ರತಿ 6ನೇ ಖರೀದಿ ಉಚಿತ"],
+["Refer a friend: both get {x}% off","दोस्त को लाइए: दोनों को {x}% छूट","ಸ್ನೇಹಿತರನ್ನು ಕರೆತನ್ನಿ: ಇಬ್ಬರಿಗೂ {x}% ರಿಯಾಯಿತಿ"]];
+const CATOFF={
+food:["Free sample with every order","हर ऑर्डर के साथ मुफ़्त सैंपल","ಪ್ರತಿ ಆರ್ಡರ್‌ನೊಂದಿಗೆ ಉಚಿತ ಸ್ಯಾಂಪಲ್"],
+cloth:["Free alteration / easy exchange","मुफ़्त अल्टरेशन / आसान एक्सचेंज","ಉಚಿತ ಆಲ್ಟರೇಶನ್ / ಸುಲಭ ಎಕ್ಸ್‌ಚೇಂಜ್"],
+craft:["Free gift wrapping","मुफ़्त गिफ़्ट रैपिंग","ಉಚಿತ ಗಿಫ್ಟ್ ರ್ಯಾಪಿಂಗ್"],
+serv:["First consultation free","पहली सलाह मुफ़्त","ಮೊದಲ ಸಲಹೆ ಉಚಿತ"],
+other:["Free home delivery above ₹500","₹500 से ऊपर मुफ़्त होम डिलीवरी","₹500 ಮೇಲೆ ಉಚಿತ ಹೋಮ್ ಡೆಲಿವರಿ"]};
+const TIPS=[
+["Few people enquire. Use clearer photos, a catchy caption and a clear call to action.","पूछताछ कम है। साफ़ फ़ोटो, आकर्षक कैप्शन और स्पष्ट कॉल-टु-एक्शन इस्तेमाल करें।","ವಿಚಾರಣೆ ಕಡಿಮೆ ಇದೆ. ಸ್ಪಷ್ಟ ಫೋಟೋ, ಆಕರ್ಷಕ ಕ್ಯಾಪ್ಷನ್ ಮತ್ತು ಸ್ಪಷ್ಟ ಕರೆ-ಟು-ಆಕ್ಷನ್ ಬಳಸಿ."],
+["Many enquire but few buy. Reply faster and offer a small discount.","पूछताछ ज़्यादा है पर खरीद कम। जल्दी जवाब दें और छोटी छूट दें।","ವಿಚಾರಣೆ ಹೆಚ್ಚು, ಖರೀದಿ ಕಡಿಮೆ. ಬೇಗ ಉತ್ತರಿಸಿ ಮತ್ತು ಸಣ್ಣ ರಿಯಾಯಿತಿ ನೀಡಿ."],
+["Great performance! Grow reach with a small local ad or referral offer.","शानदार प्रदर्शन! छोटे लोकल विज्ञापन या रेफ़रल ऑफ़र से पहुँच बढ़ाएँ।","ಅತ್ಯುತ್ತಮ ಪ್ರದರ್ಶನ! ಸಣ್ಣ ಸ್ಥಳೀಯ ಜಾಹೀರಾತು ಅಥವಾ ರೆಫರಲ್ ಕೊಡುಗೆಯಿಂದ ವ್ಯಾಪ್ತಿ ಹೆಚ್ಚಿಸಿ."]];
+const SEL={cat:["food","cloth","craft","serv","other"],aud:["youth","family","pro","senior"],bud:["b0","b1","b2"],mar:["m0","m1","m2"],tone:["friendly","festive","urgent"]};
+const PAGES=["home","profile","create","campaigns","offers","track"],NAV=["navHome","navProfile","navCreate","navCamp","navOff","navTrack"];
+const $=id=>document.getElementById(id);
+let lg=0,P={};
+try{P=JSON.parse(localStorage.getItem("gm_profile")||"{}")}catch(e){}
+try{lg=+localStorage.getItem("gm_lang")||0}catch(e){}
+const t=k=>U[LN[lg]][k];
+const fill=(s,o)=>s.replace(/\{(\w)\}/g,(m,k)=>o[k]??"");
+function fillSelects(){for(const id in SEL){const s=$(id),v=P[id]||s.value;s.innerHTML=SEL[id].map(k=>`<option value="${k}">${t(k)}</option>`).join("");s.value=SEL[id].includes(v)?v:SEL[id][0]}}
+function applyLang(){
+document.documentElement.lang=LN[lg];
+document.querySelectorAll("[data-k]").forEach(e=>e.textContent=t(e.dataset.k));
+document.querySelectorAll(".lang button").forEach(b=>b.classList.toggle("on",+b.dataset.l===lg));
+$("nav").innerHTML=PAGES.map((p,i)=>`<a href="#${p}" data-p="${p}">${t(NAV[i])}</a>`).join("");
+fillSelects();route();
+if($("capOut").children.length)genCaps();
+renderCamp();renderOff();
+}
+function route(){
+const h=(location.hash||"#home").slice(1),pg=PAGES.includes(h)?h:"home";
+PAGES.forEach(p=>$(p).classList.toggle("on",p===pg));
+document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.p===pg));
+["need1","need2","need3"].forEach(id=>$(id).hidden=!!P.prod);
+$("gprod").value=$("gprod").value||P.prod||"";
+}
+function card(tag,title,body,copy){return `<div class="card"><span class="tag">${tag}</span><h3>${title||""}</h3><p>${body}</p>${copy?`<button class="btn alt copy" data-copy="${encodeURIComponent(copy)}">${t("copy")}</button>`:""}</div>`}
+function genCaps(){
+const b=P.biz||"My Shop",c=P.city||"",p=$("gprod").value||P.prod||"product",pl=$("plat").value;
+const tags="#"+b.replace(/\s+/g,"")+(c?" #"+c.replace(/\s+/g,""):"")+" #ShopLocal #SmallBusiness #"+p.split(/\s+/)[0];
+const tone=$("tone").value;
+$("capOut").innerHTML=CAP[tone][lg].map((s,i)=>{
+let txt=fill(s,{b,c,p});
+if(pl==="WhatsApp"&&P.phone)txt+=`\n${t("call")}: ${P.phone}`;else if(pl!=="WhatsApp")txt+="\n"+tags;
+return card(pl+" · "+(i+1),"",txt.replace(/\n/g,"<br>"),txt)}).join("");
+}
+function renderCamp(){
+const el=$("campOut");if(!P.prod){el.innerHTML="";return}
+const bud=SEL.bud.indexOf(P.bud||"b0");
+const list=CAMP.filter(c=>c.b<=bud&&(c.a==="all"||c.a.includes(P.aud)));
+el.innerHTML=list.map(c=>card(t(P.aud||"senior"),c.t[lg],fill(c.d[lg],{p:P.prod}))).join("");
+}
+function renderOff(){
+const el=$("offOut");if(!P.prod){el.innerHTML="";return}
+const x=[5,10,15][SEL.mar.indexOf(P.mar||"m0")]||5;
+const all=OFF.map(o=>o[lg].replace("{x}",x));
+const cat=CATOFF[P.cat||"other"][lg];
+el.innerHTML=[...all,cat].map((s,i)=>card(i<5&&OFF[i][0].includes("{x}")?x+"% "+t("off"):t("tip"),"",s,s)).join("");
+}
+function track(){
+const r=+$("reach").value,q=+$("inq").value,s=+$("sales").value;
+const er=r?q/r*100:0,cr=q?s/q*100:0;
+const tip=er<2?TIPS[0]:cr<30?TIPS[1]:TIPS[2];
+$("trOut").innerHTML=`<div class="grid"><div class="card"><p>${t("enqRate")}</p><div class="big">${er.toFixed(1)}%</div></div><div class="card"><p>${t("convRate")}</p><div class="big">${cr.toFixed(1)}%</div></div></div><div class="note" style="margin-top:14px">💡 ${tip[lg]}</div>`;
+}
+document.addEventListener("click",e=>{
+const l=e.target.closest(".lang button");
+if(l){lg=+l.dataset.l;try{localStorage.setItem("gm_lang",lg)}catch(x){}applyLang()}
+const c=e.target.closest("[data-copy]");
+if(c){const v=decodeURIComponent(c.dataset.copy);(navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).catch(()=>{}).finally(()=>{c.textContent=t("copied");setTimeout(()=>c.textContent=t("copy"),1500)})}
+});
+$("save").onclick=()=>{
+["biz","owner","reg","cat","city","phone","prod","aud","bud","mar"].forEach(k=>P[k]=$(k).value.trim());
+try{localStorage.setItem("gm_profile",JSON.stringify(P))}catch(e){}
+$("saved").textContent=t("saved");$("gprod").value=P.prod;renderCamp();renderOff();route();
+};
+$("gen").onclick=genCaps;$("calc").onclick=track;
+window.addEventListener("hashchange",route);
+applyLang();
+["biz","owner","reg","city","phone","prod"].forEach(k=>$(k).value=P[k]||"");
+route();
+</script>
+</body>
+</html>
